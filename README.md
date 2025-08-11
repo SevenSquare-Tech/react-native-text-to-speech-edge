@@ -4,6 +4,8 @@ react-native-text-to-speech-edge component for React Native (iOS and Android)
 
 react-native-text-to-speech-edge is a mobile library for Android and iOS to convert Text in Speech using [Speech Service Azure](https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/index-text-to-speech)!
 
+[Here’s the Complete Guide to use AI for Text-to-Speech in React Native.](https://www.sevensquaretech.com/ai-text-to-speech-react-native-github-code/)
+
 ## Installing (React Native >= 0.60.0)
 
 `$ npm install react-native-text-to-speech-edge --save`
